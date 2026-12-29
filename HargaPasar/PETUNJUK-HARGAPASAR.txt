@@ -1,0 +1,22 @@
+HargaPasar — kode sumber versi saat ini
+
+Teknologi: React, TypeScript, Tailwind, shadcn/ui, TanStack Router, Recharts.
+TanStack Router digunakan sesuai kerangka proyek, bukan React Router.
+Tidak ada backend atau localStorage. Semua perubahan dan akun baru hanya bertahan selama sesi aplikasi; memuat ulang mengembalikan data awal.
+
+Menjalankan (memerlukan Bun):
+1. Buka terminal pada folder HargaPasar.
+2. Jalankan bun install
+3. Jalankan bun run dev
+4. Buka alamat yang ditampilkan terminal.
+
+Pengujian: bun run test --maxWorkers=2
+
+Akun demo:
+Admin: admin@hargapasar.id / admin123
+Pembeli: warga@hargapasar.id / warga123
+Penjual: penjual@hargapasar.id / penjual123
+
+Status: halaman Masuk, Beranda, Belanja, dan Toko Saya tersedia. Route /admin sudah diperbaiki, tetapi halaman Panel Admin hanya menampilkan pemberitahuan belum lengkap. Validasi Harga, Akun Pengguna, Kelola Produk, Kelola Data, dan Semua Pesanan belum tersedia pada halaman Panel Admin.
+
+Paket ini tidak menyertakan node_modules atau hasil kompilasi. Kode diuji pada pratinjau Lovable; instalasi lokal dari ZIP ini belum diuji.
